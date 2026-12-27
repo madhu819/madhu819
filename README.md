@@ -1,6 +1,6 @@
 - 👋 Hi, I’m M bala madhu sudhn reddy
-- 👀 I’m interested in html,css,javascript and java
-- 🌱 I’m currently learning java script
+- 👀 I’m interested in Cybersecurity
+- 🌱 I’m currently working on Authtrace
 - 📫 madhumarujolla16@gmail.com
 
 <!---
